@@ -1,0 +1,231 @@
+/* --- Estilos Base para Saiba Mais --- */
+
+/* Intro: Ajustada para que o ícone fique no topo e o texto embaixo */
+
+.intro-page {
+        padding: 0 20px;
+        margin-top: 20px;
+    }
+.intro .icon {
+    width: 100px; /* Tamanho ajustado para visibilidade */
+    height: auto;
+    flex-shrink: 0;
+}
+
+.intro .icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.intro .lead {
+    font-size: 32px;
+    line-height: 1.3;
+    color: var(--purple); /* Usando o azul padrão do projeto */
+    max-width: 900px;
+}
+
+/* Divisor (Linhas Finas) */
+.divider-container {
+    max-width: var(--max-width);
+    margin: 40px auto;
+    padding: 0 48px;
+}
+
+.divider-line {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(51, 38, 126, 0.2);
+    border: none;
+}
+
+.chips-container {
+    max-width: 1180px;
+    margin: 20px auto 40px auto;
+    padding: 0 48px; /* Mesma margem lateral da intro */
+}
+
+.chips-flex {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Alinha os chips no início (esquerda) */
+}
+
+.chip {
+    border: 1.5px solid var(--purple); /* Linha um pouco mais fina para elegância */
+    border-radius: 50px;
+    padding: 8px 20px;
+    color: var(--purple);
+    background: transparent;
+    font-weight: 500;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.chip:hover {
+    background: var(--purple);
+    color: var(--white);
+}
+
+
+
+/* Seção Associados - Cabeçalho e Alinhamento à Direita */
+.associates {
+    max-width: var(--max-width);
+    margin: 60px auto;
+    padding: 0 48px;
+    display: flex;
+    flex-direction: column;
+}
+
+.associates-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    border-bottom: 1px solid rgba(51, 38, 126, 0.1);
+    padding-bottom: 20px;
+}
+
+.associates-header h2 {
+    color: var(--purple);
+    font-size: 48px;
+    margin: 0;
+}
+
+/* Container para empurrar conteúdo para a direita */
+.associates-content-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinha fotos e lista à direita */
+    width: 100%;
+}
+
+/* Grid de Fotos (Headshots) à direita */
+.headshots {
+    display: flex;
+    gap: 32px;
+    justify-content: flex-end;
+    margin-bottom: 48px;
+    width: 100%;
+}
+
+.headshot-card {
+    width: 280px;
+    text-align: left; /* Mantém o texto da legenda alinhado à esquerda do card */
+}
+
+.headshot-card img {
+    width: 100%;
+    height: 320px;
+    border-radius: 8px;
+    object-fit: cover;
+    display: block;
+}
+
+.headshot-card .meta {
+    margin-top: 16px;
+}
+
+.headshot-card .meta strong {
+    font-size: 18px;
+    display: block;
+    color: var(--purple);
+}
+
+/* Lista de Associados (Linhas) */
+.assoc-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 60px;
+    width: 100%;
+}
+
+.assoc-row {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(51, 38, 126, 0.1);
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+    color: var(--purple);
+}
+
+.btn-voltar {
+    background: var(--purple);
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .intro { padding: 0 24px; }
+    .intro .lead { font-size: 24px; }
+    .associates-content-wrapper { align-items: center; }
+    .headshots { flex-wrap: wrap; justify-content: center; }
+    .assoc-list { grid-template-columns: 1fr; }
+    .associates-header h2 { font-size: 32px; }
+}
+
+
+.weather-icon-box { margin-bottom: 24px; }
+.weather-icon-box img { width: 80px; height: auto; }
+
+.stepped-container p {
+        font-size: 24px; /* Diminuído de 38px para caber no celular */
+        padding-left: 0 !important; /* Removemos a escadinha no mobile */
+        text-align: left;
+        line-height: 1.3;
+        margin-bottom: 5px;
+    }
+
+/* Recuos da escadinha */
+/* Estrutura de recuo irregular (Escadinha) */
+.step-1 { padding-left: 0; }
+.step-2 { padding-left: 20px; }
+.step-3 { padding-left: 5px; } /* Recuo menor como no seu exemplo */
+.step-4 { padding-left: 40px; }
+.step-5 { padding-left: 15px; }
+
+/* Associados à Direita e Longe do Footer */
+.associates-section {
+    max-width: 1180px;
+    margin: 60px auto 180px auto; /* 180px de margem no fundo evita o footer */
+    padding: 0 48px;
+    position: relative;
+}
+
+.associates-content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinha o conteúdo à direita */
+    width: 100%;
+}
+
+.headshots {
+    display: flex;
+    gap: 20px;
+    justify-content: flex-end; /* Fotos coladas na direita */
+    width: 80%; /* Ocupa apenas parte da tela */
+}
+
+.assoc-list {
+    width: 80%; /* Alinhado com as fotos */
+    margin-top: 30px;
+}
+.associates-section {
+    max-width: 1180px;
+    margin: 60px auto 200px auto; /* Espaço extra para o footer não cobrir */
+    padding: 0 48px;
+}
+
+.associates-content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; 
+    width: 100%;
+}

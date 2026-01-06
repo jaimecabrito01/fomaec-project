@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FOMAEC - Home</title>
+    <link rel="stylesheet" href="styles/home.css">
+    
+</head>
+<body>
+<header class="topbar">
+  <div class="container-fluid-header">
+    <img class="logo" src="https://www.figma.com/api/mcp/asset/cb8de45c-abf6-48bb-b240-f2525bb381f2" alt="FOMAEC logo">
+    
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="saibamais.html" class="nav-link">Saiba Mais</a>
+      <a href="#agenda" class="nav-link">Agenda</a>
+      <a href="#noticias" class="nav-link">Notícias</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" style="background-image:url('https://www.figma.com/api/mcp/asset/be36c902-f048-4ae8-9996-06b6a25c0ffc')">
+  <div class="overlay"></div>
+  <div class="hero-content-left">
+    <h1>FOMAEC</h1>
+    <p class="subtitle">Por uma<br>Justiça Climática</p>
+    <a class="btn btn-primary" href="#agenda">Saiba mais</a>
+  </div>
+</section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Nossas atividades</h2>
+        <div class="activities-grid">
+          <div class="card">
+            <div class="icon"><img src="https://www.figma.com/api/mcp/asset/af88d576-e367-474a-9953-2c45ce6583bb" alt="Educação"></div>
+            <div class="title">Educação e Conscientização</div>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="https://www.figma.com/api/mcp/asset/052bcc0f-4404-4211-b6de-9af2f67108ae" alt="Preservação"></div>
+            <div class="title">Preservação e Ação Ambiental</div>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="https://www.figma.com/api/mcp/asset/f3d7f604-221b-4b65-b2d6-87e9e3b46989" alt="Participação"></div>
+            <div class="title">Participação Social e Política</div>
+          </div>
+          <div class="card">
+            <div class="icon"><img src="https://www.figma.com/api/mcp/asset/f217ba24-bef9-4f9a-b844-1a2531be6b31" alt="Pesquisa"></div>
+            <div class="title">Pesquisa e Conhecimento</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section id="agenda" class="agenda-section-full">
+    <div class="agenda-content">
+        <img src="https://www.figma.com/api/mcp/asset/5df1d0e5-ec58-4410-a92e-4e9550f4c6e4" alt="Evento">
+        <div class="events-details">
+            <h3>Agenda Pelo Meio Ambiente</h3>
+            <div class="events-list">
+                <p><strong>Fevereiro 18:</strong> Encontro Anual pela Justiça Climática</p>
+                <p><strong>Março 22:</strong> Caminhada pelas Águas do Planeta</p>
+                <p><strong>Abril 25 a 27:</strong> Cúpula da Terra Jovem</p>
+                <p><strong>Junho 5:</strong> Festival do Meio Ambiente e da Vida</p>
+                <p><strong>Agosto 10:</strong> Fórum de Inovação Climática</p>
+                
+                <a class="btn-secondary" href="#">Ver agenda completa</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Últimas Notícias</h2>
+        <div class="news-grid">
+          <article class="news-card">
+            <div class="thumb"></div>
+            <p>Texto breve apresentando informações e acontecimentos para eventos ou noticias</p>
+            <a class="lermais" href="#">Ler mais →</a>
+          </article>
+          <article class="news-card">
+            <div class="thumb"></div>
+            <p>Texto breve apresentando informações e acontecimentos para eventos ou noticias</p>
+            <a class="lermais" href="#">Ler mais →</a>
+          </article>
+          <article class="news-card">
+            <div class="thumb"></div>
+            <p>Texto breve apresentando informações e acontecimentos para eventos ou noticias</p>
+            <a class="lermais" href="#">Ler mais →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   <style>
+    /* O container agora tem o mesmo azul da onda */
+    .footer-wrapper {
+        position: relative;
+        margin-top: 100px; 
+        background-color: #33267E; /* Azul da onda */
+        width: 100%;
+        padding-bottom: 60px;
+    }
+
+    /* A onda agora serve como um divisor no TOPO */
+    .wave-container {
+        position: absolute;
+        top: -150px; /* Ajuste para encaixar na seção de cima */
+        left: 0;
+        width: 100%;
+        line-height: 0;
+        z-index: 1;
+        pointer-events: none;
+    }
+
+    .wave-container svg {
+        display: block;
+        width: 100%;
+        height: 200px; /* Altura da transição da onda */
+    }
+
+    /* Texto agora é BRANCO para ler sobre o azul */
+    .footer-content-merged {
+        position: relative;
+        z-index: 2;
+        padding-top: 50px;
+        color: #FFFFFF; 
+        max-width: 1200px;
+        margin: 0 auto;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .footer-flex {
+        display: flex;
+        gap: 60px;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+
+    .footer-brand-info {
+        flex: 1;
+        max-width: 360px;
+    }
+
+    .footer-brand-info h4 {
+        font-size: 24px;
+        font-weight: 600;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .footer-stats-grid {
+        flex: 2;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 30px;
+    }
+
+    .stat-item .stat-number {
+        font-size: 56px;
+        font-weight: 700;
+        letter-spacing: -2px;
+        line-height: 1;
+        margin-bottom: 8px;
+        color: #FFFFFF;
+    }
+
+    .stat-item .stat-desc {
+        font-size: 14px;
+        line-height: 1.4;
+        opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+        .footer-flex { flex-direction: column; text-align: center; }
+        .footer-stats-grid { justify-items: center; }
+        .wave-container { top: -80px; }
+    }
+</style>
+
+<div class="footer-wrapper">
+    <div class="wave-container">
+        <svg viewBox="0 0 1920 300" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M-375.448 182.156C419.578 -194.943 736.002 287.305 1436.22 196.922C1781.79 152.317 1858.69 -71.3037 2308.1 23.8326V300H-375.448V182.156Z" fill="#33267E"></path>
+        </svg>
+    </div>
+
+    <footer class="footer-content-merged">
+        <div class="footer-flex">
+            <div class="footer-brand-info">
+                <h4>Preservar o meio ambiente é proteger o futuro do nosso clima.</h4>
+                <p style="margin-top: 20px;">
+                    <strong>Contatos</strong><br>
+                    Instagram: @fomaec<br>
+                    Telefone: (98) XXX-XX
+                </p>
+            </div>
+
+            <div class="footer-stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">100mil+</div>
+                    <div class="stat-desc">Pessoas impactadas pela causa ambiental</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">36</div>
+                    <div class="stat-desc">Eventos participados em todo o Brasil</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-desc">Seminários apresentados em todo o Brasil</div>
+                </div>
+            </div>
+        </div>
+        
+        <p style="text-align:center; margin-top:80px; font-size:12px; opacity:0.5;">
+            © 2024 FOMAEC. Todos os direitos reservados.
+        </p>
+    </footer>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,194 @@
+/* agenda.css - Estilos Refinados */
+
+/* --- TÍTULO E INTRODUÇÃO --- */
+.agenda-page {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Ícone de clima (nuvem) acima do texto */
+.weather-icon-box {
+    max-width: var(--max-width);
+    margin: 0 auto 30px;
+    padding: 0 48px;
+}
+
+.weather-icon-box img {
+    width: 100px;
+    height: auto;
+}
+
+.title-block {
+    max-width: var(--max-width);
+    margin: 0 auto 40px;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    padding: 0 48px;
+}
+
+.title-left {
+    flex: 1.2;
+}
+
+.title-right {
+    flex: 1;
+}
+
+.title-left p:first-child {
+    color: var(--purple);
+    font-size: 20px;
+    text-transform: none;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.title-left p:nth-child(2) {
+    font-size: 42px; /* Aumentado para destaque como no design */
+    font-weight: 700;
+    color: var(--purple);
+    line-height: 1.1;
+    margin-top: 10px;
+}
+
+.title-right p {
+    font-style: italic;
+    color: var(--purple); /* Todo texto em azul agora */
+    line-height: 1.4;
+    font-size: 16px;
+    text-align: justify;
+}
+
+/* --- LISTAGEM DE EVENTOS --- */
+.events-list {
+    max-width: var(--max-width);
+    margin: 60px auto;
+    padding: 0 48px;
+}
+
+.event {
+    padding: 24px 0;
+    color: var(--purple); /* Garante que todo o texto seja azul */
+}
+
+.event p {
+    margin: 4px 0;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Estilo específico para as datas */
+.event p strong {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* Linha Azul Fina (Separator) */
+.separator {
+    height: 1px;
+    background: var(--purple);
+    opacity: 0.2; /* Linha fina e elegante */
+    margin: 0;
+}
+
+/* Botão Voltar alinhado à direita no final da lista */
+.btn-voltar-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+}
+
+.btn-voltar {
+    background: var(--purple);
+    color: var(--white);
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: opacity 0.3s;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .title-block {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .title-left p:nth-child(2) {
+        font-size: 32px;
+    }
+}
+/* ==========================================================================
+   AJUSTES RESPONSIVOS - PÁGINA DE AGENDA
+   ========================================================================== */
+
+@media (max-width: 768px) {
+    /* 1. Ajuste do Bloco de Título (de lado a lado para um embaixo do outro) */
+    .title-block {
+        display: flex;
+        flex-direction: column; /* Empilha o texto no celular */
+        padding: 20px;
+        text-align: center; /* Centraliza para facilitar a leitura */
+        gap: 20px;
+    }
+
+    .title-left p:last-child {
+        font-size: 28px; /* Diminui o destaque do nome do último evento */
+        line-height: 1.2;
+    }
+
+    .title-right {
+        padding-left: 0; /* Remove recuos laterais se existirem */
+        font-size: 16px;
+    }
+
+    /* 2. Ajuste do Ícone de Clima */
+    .weather-icon-box {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    .weather-icon-box img {
+        width: 80px; /* Reduz um pouco o ícone no celular */
+    }
+
+    /* 3. Ajuste da Lista de Eventos */
+    .agenda-page {
+        padding: 0 15px; /* Evita que o texto encoste nas bordas físicas do celular */
+    }
+
+    .event {
+        padding: 20px;
+        background: rgba(255, 255, 255, 0.5); /* Leve fundo para destacar o card */
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+
+    .event p {
+        font-size: 15px; /* Ajuste fino na leitura */
+        margin-bottom: 8px;
+    }
+
+    /* 4. Separador e Botão Voltar */
+    .separator {
+        width: 100%;
+        margin: 30px 0;
+    }
+
+    .btn-voltar-container {
+        text-align: center;
+        width: 100%;
+    }
+
+    .btn-voltar {
+        display: block; /* Faz o botão ocupar a largura quase toda ou ser bem visível */
+        padding: 15px;
+        font-size: 18px;
+    }
+}
+
+/* Ajuste para telas muito pequenas (iPhone SE, etc) */
+@media (max-width: 400px) {
+    .title-left p:last-child {
+        font-size: 24px;
+    }
+}
